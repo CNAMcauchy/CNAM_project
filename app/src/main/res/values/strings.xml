@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sensors</string>
+    <string name="start_discovering">Start Discovering</string>
+    <string name="fermer">Fermer</string>
+    <string name="bonded_devices">BONDED DEVICES:</string>
+    <string name="bluetooth_manager">BLUETOOTH MANAGER:</string>
+    <string name="bluetooth">bluetooth</string>
+    <string name="nom_de_l_appareil">Nom de l\'appareil</string>
+    <string name="adresse_mac">adresse MAC</string>
+    <string name="bluetooth_adapter_name">BLUETOOTH ADAPTER NAME:</string>
+    <string name="bluetooth_adapter_adress">BLUETOOTH ADAPTER ADRESS:</string>
+    <string name="state">STATE:</string>
+    <string name="scan_mode">SCAN MODE:</string>
+    <string name="nombre_d_appareils_trouv_s">nombre d\'appareils trouvés :</string>
+    <string name="message">Message</string>
+    <string name="envoyer">Envoyer</string>
+    <string name="discovered_started">DISCOVERED STARTED</string>
+    <string name="deconnexion">Deconnexion</string>
+    <string name="processseur">processseur</string>
+</resources>

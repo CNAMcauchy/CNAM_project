@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- On décale la forme pour cacher les bordures Haut, Gauche et Droite -->
+    <!-- Seule la bordure Bas (Bottom) restera visible dans le layout -->
+    <item
+        android:top="-3dp"
+        android:left="-3dp"
+        android:right="-3dp">
+
+        <shape android:shape="rectangle">
+            <!-- VRAI fond transparent garanti -->
+            <solid android:color="@android:color/transparent" />
+
+            <!-- Épaisseur et couleur de votre ligne du bas -->
+            <stroke
+                android:width="2dp"
+                android:color="#FFFFFF" />
+        </shape>
+
+    </item>
+</layer-list>
+
+
+
